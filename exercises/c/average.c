@@ -7,9 +7,9 @@ int main(int argc, char *argv[]) {
   printf("Insert b\n");
   scanf("%f", &b);
 
-  c = (a + b) / 2;
+  m = (a + b) / 2;
 
-  printf("Average = %f\n", c);
+  printf("Average = %f\n", m);
 
   return 0;
 }
